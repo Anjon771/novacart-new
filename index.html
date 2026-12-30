@@ -1,21 +1,60 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NovaCart — Better Products. Better Everyday.</title>
-    <meta name="description" content="NovaCart is a premium modern e-commerce storefront featuring thoughtfully selected products designed to make everyday life simpler, smarter, and better." />
-    <meta property="og:title" content="NovaCart — Better Products. Better Everyday." />
-    <meta property="og:description" content="NovaCart is a premium modern e-commerce storefront featuring thoughtfully selected products designed to make everyday life simpler, smarter, and better." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body class="bg-white text-[#111111] antialiased selection:bg-[#111111] selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad Wheel | It only goes left</title>
+<meta name="description" content="A small supermarket page. You push a cart that only turns left as you scroll, and buy things you did not want.">
+<link rel="icon" href="img/crt.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Bad Wheel</a>
+  <nav aria-label="Main"><a href="#make">Drive</a><a href="#menu">Shelves</a><a href="#about">Boris</a><a href="#find">Why?</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<svg class="fl" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V300H0Z" fill="#fdfffe"/><path d="M-600 300L-60 0H-5.0L-500.0 300Z" fill="#cfeed6"/><path d="M-400 300L50 0H105.0L-300.0 300Z" fill="#cfeed6"/><path d="M-200 300L160 0H215.0L-100.0 300Z" fill="#cfeed6"/><path d="M0 300L270 0H325.0L100.0 300Z" fill="#cfeed6"/><path d="M200 300L380 0H435.0L300.0 300Z" fill="#cfeed6"/><path d="M400 300L490 0H545.0L500.0 300Z" fill="#cfeed6"/><path d="M600 300L600 0H655.0L700.0 300Z" fill="#cfeed6"/><path d="M800 300L710 0H765.0L900.0 300Z" fill="#cfeed6"/><path d="M1000 300L820 0H875.0L1100.0 300Z" fill="#cfeed6"/><path d="M1200 300L930 0H985.0L1300.0 300Z" fill="#cfeed6"/><path d="M1400 300L1040 0H1095.0L1500.0 300Z" fill="#cfeed6"/><path d="M1600 300L1150 0H1205.0L1700.0 300Z" fill="#cfeed6"/></svg>
+  <h1><span><i>It only</i></span> <span><i>goes left</i></span></h1>
+  <div class="ct"><svg viewBox="-50 -120 420 350" role="img" aria-label="A shopping cart with one bad wheel"><g class="jt"><g transform="translate(140 0) rotate(-8) scale(.8)"><path d="M-40-50H40V50H-40Z" fill="#e5322d"/><path d="M-40-20H40V22H-40Z" fill="#fff"/><path d="M-43-56H43V-44H-43ZM-43 44H43V56H-43Z" fill="#aab4c8"/><path d="M-14 6L-14-12L-4-4H4L14-12V6Q14 16 0 16T-14 6Z" fill="#262335"/></g><g transform="translate(220 -14) rotate(7) scale(.9)"><path d="M-40-50H40V50H-40Z" fill="#1fa855"/><path d="M-40-20H40V22H-40Z" fill="#fff"/><path d="M-43-56H43V-44H-43ZM-43 44H43V56H-43Z" fill="#aab4c8"/><path d="M-14 6L-14-12L-4-4H4L14-12V6Q14 16 0 16T-14 6Z" fill="#262335"/></g><g transform="translate(290 6) rotate(20) scale(.7)"><path d="M-40-50H40V50H-40Z" fill="#ff9d1c"/><path d="M-40-20H40V22H-40Z" fill="#fff"/><path d="M-43-56H43V-44H-43ZM-43 44H43V56H-43Z" fill="#aab4c8"/><path d="M-14 6L-14-12L-4-4H4L14-12V6Q14 16 0 16T-14 6Z" fill="#262335"/></g><path d="M-10-20H50L90 170H300" stroke="#8d97ad" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 20H350L316 140H88Z" fill="#fff"/><path d="M62 20H350L316 140H88Z" fill="none" stroke="#8d97ad" stroke-width="11" stroke-linejoin="round"/><path d="M118 20L132 140M174 20L180 140M230 20V140M288 20L272 140M70 60H338M80 100H328" stroke="#8d97ad" stroke-width="7"/><path d="M-26-20H22" stroke="#e5322d" stroke-width="23" stroke-linecap="round"/><g transform="translate(120 196)"><circle r="25" fill="#262335"/><circle r="10" fill="#cfd6e4"/></g><g transform="translate(284 196)"><g class="bw"><circle r="25" fill="#262335"/><circle r="10" fill="#cfd6e4"/><path d="M-34-30L-52-44M34-30L52-44M-40 0H-60M40 0H60" stroke="#e5322d" stroke-width="7" stroke-linecap="round"/></g></g></g></svg></div>
+  <div class="say"><p>A small shop where you find everything except the milk.</p><a class="btn" href="#menu">Take a cart</a></div>
+</div></section>
 
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="cc"><rect width="600" height="600" rx="40"/></clipPath><pattern id="cp" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#eafbee"/><path d="M0 0H40V40H0ZM40 40H80V80H40Z" fill="#d6f3dd"/></pattern></defs><g clip-path="url(#cc)"><rect width="600" height="600" fill="url(#cp)"/><g transform="translate(196 196)"><path d="M0 0H208V96H0Z" fill="#fff"/><path d="M0 0H208V96H0Z" fill="none" stroke="#c7cfdf" stroke-width="7"/><circle cx="22" cy="22" r="11" fill="#e5322d"/><circle cx="22" cy="52" r="11" fill="#ff9d1c"/><circle cx="52" cy="22" r="11" fill="#1fa855"/><circle cx="52" cy="52" r="11" fill="#e5322d"/><circle cx="82" cy="22" r="11" fill="#ff9d1c"/><circle cx="82" cy="52" r="11" fill="#1fa855"/><circle cx="112" cy="22" r="11" fill="#e5322d"/><circle cx="112" cy="52" r="11" fill="#ff9d1c"/><circle cx="142" cy="22" r="11" fill="#1fa855"/><circle cx="142" cy="52" r="11" fill="#e5322d"/><circle cx="172" cy="22" r="11" fill="#ff9d1c"/><circle cx="172" cy="52" r="11" fill="#1fa855"/></g><g transform="translate(196 310)"><path d="M0 0H208V96H0Z" fill="#fff"/><path d="M0 0H208V96H0Z" fill="none" stroke="#c7cfdf" stroke-width="7"/><circle cx="22" cy="22" r="11" fill="#4b7bf0"/><circle cx="22" cy="52" r="11" fill="#ffd21f"/><circle cx="52" cy="22" r="11" fill="#e5322d"/><circle cx="52" cy="52" r="11" fill="#4b7bf0"/><circle cx="82" cy="22" r="11" fill="#ffd21f"/><circle cx="82" cy="52" r="11" fill="#e5322d"/><circle cx="112" cy="22" r="11" fill="#4b7bf0"/><circle cx="112" cy="52" r="11" fill="#ffd21f"/><circle cx="142" cy="22" r="11" fill="#e5322d"/><circle cx="142" cy="52" r="11" fill="#4b7bf0"/><circle cx="172" cy="22" r="11" fill="#ffd21f"/><circle cx="172" cy="52" r="11" fill="#e5322d"/></g><path d="M0 0H600V34H0Z" fill="#1fa855"/><path d="M0 34V600H20V34Z" fill="#c7cfdf"/><path d="M580 34V600H600V34Z" fill="#c7cfdf"/><path id="rt" stroke="#262335" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round" fill="none" opacity=".5"/><g transform="translate(300 66)"><rect x="-58" y="-28" width="116" height="50" rx="10" fill="#fff"/><text y="8" text-anchor="middle" font-size="28" fill="#1fa855">MILK</text></g><g id="tn"><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g><g><circle r="19" fill="#e5322d"/><circle r="12" fill="#cfd6e4"/></g></g><g id="kt"><ellipse rx="22" ry="34" fill="#ff9d1c"/><circle cy="-38" r="20" fill="#ff9d1c"/><path d="M-18-48L-18-68L-4-56ZM18-48L18-68L4-56Z" fill="#ff9d1c"/><path d="M0 30Q20 60 -10 74" stroke="#ff9d1c" stroke-width="10" fill="none" stroke-linecap="round"/></g><g id="ca"><path d="M-30 40L-24 76M30 40L24 76" stroke="#f3c9a5" stroke-width="13" stroke-linecap="round"/><ellipse cy="92" rx="44" ry="22" fill="#4b7bf0"/><circle cy="90" r="23" fill="#6b3d1a"/><path d="M-36 42H36L30-60H-30Z" fill="#fff" stroke="#8d97ad" stroke-width="8" stroke-linejoin="round"/><path d="M-12 42L-10-60M12 42L10-60M-34 8H34M-32-26H32" stroke="#8d97ad" stroke-width="4"/><path d="M-36 46H36" stroke="#e5322d" stroke-width="12" stroke-linecap="round"/><g id="in"><circle cx="-14" cy="22" r="12" fill="#e5322d"/><circle cx="14" cy="16" r="13" fill="#4b7bf0"/><circle cx="-10" cy="-12" r="12" fill="#ffd21f"/><circle cx="14" cy="-18" r="11" fill="#ff9d1c"/><circle cx="0" cy="-42" r="12" fill="#e5322d"/></g></g><g id="sq"><path d="M-62-22H62Q74-22 74-10V12Q74 24 62 24H-62Q-74 24-74 12V-10Q-74-22-62-22Z" fill="#262335"/><text y="11" text-anchor="middle" font-size="28" fill="#ffd21f" id="st">squeak</text></g></g></svg></div>
+  <div><h2>You only want milk</h2><ol id="steps">
+    <li><h3>Take a cart</h3><p>They all look the same. You took that one.</p></li>
+    <li><h3>Left</h3><p>The milk is on the right. You can see it. Bye, milk.</p></li>
+    <li><h3>Left again</h3><p>That was a tower. Somebody made that by hand.</p></li>
+    <li><h3>And left</h3><p>You have nine tins of cat food. Now you have a cat.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">On the shelves</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Boris fixes the wheels</h2><p class="rise">Boris has oiled every wheel in this shop, and only one still sings. Boris is proud of it and puts it at the front each morning.</p><p class="rise">One day last year it went right. Boris wrote the date on the wall.</p></div>
+  <div class="pic2 rise"><img src="img/whe.webp" alt="A shopping cart wheel" width="582" height="543" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/mil.webp" alt="A carton of milk" width="246" height="526" loading="lazy"></div>
+  <div><h2 class="rise">How do I go right?</h2><p class="rise">Go left three times. It is the same thing, and you will also see the biscuits.</p><p class="rise"><a class="btn" href="#menu">Get the milk</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(28vw,448px)"><span style="--i:0">S</span><span style="--i:1">q</span><span style="--i:2">u</span><span style="--i:3">e</span><span style="--i:4">a</span><span style="--i:5">k</span></p><div class="wrap foot"><p>You took the same cart again, did you not?</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your cart</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>

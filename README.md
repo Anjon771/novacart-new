@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Bad Wheel
 
-# Run and deploy your AI Studio app
+a small supermarket site with a scroll story about a cart that only goes left It works on phones and computers.
 
-This contains everything you need to run your app locally.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-View your app in AI Studio: https://ai.studio/apps/06ea88ee-33dc-4015-9308-4996339cbda5
+## Run it
 
-## Run Locally
+Open `index.html` in a browser. There is nothing to install.
 
-**Prerequisites:**  Node.js
+## Change it
 
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on NovaCart. The page, styles and scripts were rewritten; the pictures were drawn for this version.
